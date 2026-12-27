@@ -1,0 +1,6 @@
+ticker,grant_date,filing_date,event_type,price_gbp,shares,notes,Total Cost,Average
+TSCO.L,2026-22-12,2026-23-12,purchase,5.31,303,,1608.93,
+TSCO.L,2026-22-12,2026-23-12,purchase,5.312,550,,2921.6,
+TSCO.L,2026-22-12,2026-23-12,purchase,5.274,"1,144",,6033.456,
+TSCO.L,2026-22-12,2026-23-12,purchase,5.32,702,,3734.64,
+Totals,,,,,2699,,14298.626,5.297749537
