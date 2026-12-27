@@ -1,1 +1,2 @@
 Investigating if Tesco filed their filings on time and correctly without suspicion. I took 4 tranches from its report on the 22nd December.
+Shares were purchased on the 22nd December and Filed on the 23rd December. Is_Late == Not True. I used pandas, yFinance and matplotlib to make the graph comparing Tesco with ISLE 100, tracking any abnormality from it. I found Tesco typically moved against it and has an abnormality index of -7%.
