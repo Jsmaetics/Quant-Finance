@@ -1,1 +1,1 @@
-Investigating if Tesco filed their filings on time and correctly without suspicion. I took 4 tranches from its report on the 22nd December.
+Investigating if Tesco filed their filings on time and correctly without suspicion. I took 4 tranches from its report on the 22nd December. Also learning SQL to scan YFinance Tesco data to track the value of shares over 1 and 5 day periods for the month of December.
